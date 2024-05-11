@@ -3,12 +3,12 @@ Welcome to the YoutubeClone wiki!
 # Introduction
 A responsive React.js app with custom categories, video section, search section, channel feed, and suggested videos. It is a replica of the core functionalities of YouTube. 
 
-#Prerequisites
+# Prerequisites
 * Basic understanding of React.js and web development.
 * Node.js and npm installed on your machine
 * Basic understanding of APIs and how to make HTTP requests to fetch data.
 
-#Setup
+# Setup
 No .env file added here. Create an .env file with this format:
 ```bash
   REACT_APP_RAPID_API_KEY = <KEY>
@@ -28,7 +28,7 @@ To start the development server:
   npm start
 ```
 
-#Components
+# Components
 Home Page: 
 ![HOME PAGE](https://drive.google.com/file/d/1g1t_Gp0Js6pCDbB04-t7lDyRuxhrbeot/view?usp=drive_link)
 
@@ -44,7 +44,7 @@ Channel Feed: Channel page with channel details and uploaded videos.
 Video: Video player and recommended videos.
 ![Video Player](https://drive.google.com/file/d/1fkSVYJcddRCnei8_fnb2--oNccKFoNop/view?usp=drive_link)
 
-#Tech Stack
+# Tech Stack
 React.js: For building user interfaces and easy user navigation.
 HTML/CSS: For basic structure and styling of application.
 Material UI: For pre-designed components and better UI.
@@ -52,7 +52,7 @@ React Router: For routing within the application.
 Axios: For making HTTP requests to fetch data.
 YouTube v3 API: To fetch video data.
 
-#Features
+# Features
 After running the application successfully, the following actions can be performed:
 - Browse videos: Watch videos uploaded by other users.
 - Recommended videos: Watch videos related to your interest or past interaction.
@@ -61,12 +61,12 @@ After running the application successfully, the following actions can be perform
 - Interact with videos: Share and watch later and video player interactions.
 - Responsive design: Adaptation to various devices and sizes of screen.
 
-#Troubleshooting
+# Troubleshooting
 For issues, consider these steps:
 - Check the browser console for error messages.
 - Verify all dependencies are correctly installed.
 - Ensure a supported web browser is being used.
 
-#Contact Here
+# Contact Here
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratibha-yadav-6bab53237/)
 [![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/pratibh_ay)
