@@ -45,12 +45,12 @@ Video: Video player and recommended videos.
 ![Video Player](https://drive.google.com/file/d/1fkSVYJcddRCnei8_fnb2--oNccKFoNop/view?usp=drive_link)
 
 # Tech Stack
-React.js: For building user interfaces and easy user navigation.
-HTML/CSS: For basic structure and styling of application.
-Material UI: For pre-designed components and better UI.
-React Router: For routing within the application.
-Axios: For making HTTP requests to fetch data.
-YouTube v3 API: To fetch video data.
+- React.js: For building user interfaces and easy user navigation.
+- HTML/CSS: For basic structure and styling of application.
+- Material UI: For pre-designed components and better UI.
+- React Router: For routing within the application.
+- Axios: For making HTTP requests to fetch data.
+- YouTube v3 API: To fetch video data.
 
 # Features
 After running the application successfully, the following actions can be performed:
